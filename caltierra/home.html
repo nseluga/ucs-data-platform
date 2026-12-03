@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>CalTIERRA</title>
+        <link rel="stylesheet" href="css/home.css">
+    </head>
+    <body>
+        <header class="site-header">
+            <div class="logos">
+                <img class="ucs-logo" src="img/ucs_logo.webp" alt="Union of Concerned Scientists">
+                <img src="img/hmc_logo.webp" alt="Harvey Mudd College">
+            </div>
+            <h1>CalTIERRA</h1>
+        </header>
+        <main>
+            <p class="tagline">Tools and Information for Evaluating and Repurposing Rural Agricultural Land</p>
+            <div class="home-actions">
+                <!-- Tutorial / Go to Map buttons go here (teammates) -->
+                 <div class="button-row">
+                    <a href="home.html" class="nav-btn tutorial">← Tutorial</a>
+                    <a href="index.html" class="nav-btn map">Go to Map →</a>
+                </div>
+            </div>
+            <h2>See some example maps below</h2>
+            <!-- Each example opens the map with that layer on (Figma deep links).
+                 Images are Figma mockups: swap for real map screenshots once layers render. -->
+            <section class="examples">
+                <a href="index.html?layers=crop">
+                    <img src="img/example-crop.png" alt="Example map: crop coverage around Fresno">
+                </a>
+                <a href="index.html?layers=et">
+                    <img src="img/example-water.png" alt="Example map: water use (evapotranspiration) around Fresno">
+                </a>
+                <a href="index.html?layers=crop,et">
+                    <img src="img/example-both.png" alt="Example map: crop coverage and water use together around Fresno">
+                </a>
+            </section>
+        </main>
+    </body>
+</html>
