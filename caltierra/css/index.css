@@ -155,3 +155,32 @@ main h2 {
 #mapdiv {
     height: calc(100vh - var(--header-background-height));
 }
+/* Landing fits one screen on desktop: spacing and example images shrink
+   with the window height so the page never scrolls and the header stays put.
+   Phones (<=800px) still scroll: three stacked examples can't fit. */
+@media (min-width: 801px) {
+    .landing {
+        display: flex;
+        flex-direction: column;
+        height: 100vh;
+        height: 100dvh;
+    }
+    .landing main {
+        flex: 1;
+        min-height: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+    }
+    .landing .tagline { margin-top: 2vh; }
+    .landing .home-actions { min-height: 0; margin: 0; }
+    .landing .button-row { margin: 0; }
+    .landing .nav-btn { font-size: clamp(1.25rem, 4.5vh, 3rem); }
+    .landing .examples { margin: 0 auto; align-items: center; }
+    .landing .examples a { justify-self: center; }
+    .landing .examples img {
+        width: auto;
+        max-width: 100%;
+        max-height: 34vh;
+    }
+}
