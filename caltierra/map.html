@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>CalTIERRA</title>
+        <link rel="stylesheet" href="css/index.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/4.0.0/jquery.min.js"></script>
+    </head>
+    <body>
+        <header class="site-header">
+            <div class="logos">
+                <img class="ucs-logo" src="img/ucs_logo.webp" alt="Union of Concerned Scientists">
+                <img src="img/hmc_logo.webp" alt="Harvey Mudd College">
+            </div>
+            <h1>CalTIERRA</h1>
+        </header>
+        <main>
+            <p class="tagline">Tools and Information for Evaluating and Repurposing Rural Agricultural Land</p>
+            <div class="row">
+                <div id="side_panel" class="col-md-3">
+                    <h4 style="text-align:center;padding-top:10px;">Layers</h4>
+                </div>
+                <div id = "mapdiv" class="col-md-9"></div>
+            </div>
+        </main>
+        <script>
+            var mymap = L.map('mapdiv')
+            mymap.setView([36.8, -119.4], 6);
+
+            var backgroundLayer = L.tileLayer('http://tile.openstreetmap.org/{z}/{x}/{y}.png')
+            mymap.addLayer(backgroundLayer);
+        </script>
+    </body>
+</html>

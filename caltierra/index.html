@@ -4,65 +4,39 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>CalTIERRA</title>
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/4.0.0/jquery.min.js"></script>
-        <style>
-            .header {
-                height: 75px;
-                background-color:#D1EBC8;
-            }
-            #side_panel {
-                height: 100vh;
-            }
-            #mapdiv {
-                height: 100vh;
-            }
-            .center {
-                display: flex;
-                justify-content: center;
-                align-items: center;
-            }
-            img {
-                max-width: 100%;
-                height: auto;
-                object-fit: cover;
-            }
-            .row.header img {
-                height:100%;
-                width:100%;
-                object-fit: contain;
-            }
-        </style>
+        <link rel="stylesheet" href="css/index.css">
     </head>
-        <div class="container-fluid">
-            <div class="header row">
-                <div class="col-md-4">
-                    <div class="header row">
-                        <div class="header col-md-6 center"><img src="img/ucs_logo.webp"></div>
-                        <div class="header col-md-6 center"><img src="img/hmc_logo.webp"></div>
-                    </div>
-                </div>
-                <div class="col-md-4 center">
-                    <h2>CalTIERRA</h2>
-                </div>
-                <div class="col-md-4 center">Tools and Information for Evaluating and Repurposing Rural Agricultural Land</div>
-            </div>
-            <div class="row">
-                <div id="side_panel" class="col-md-3">
-                    <h4 style="text-align:center;padding-top:10px;">Layers</h4>
-                </div>
-                <div id = "mapdiv" class="col-md-9"></div>
-            </div>
-        </div>
     <body>
-        <script>
-            var mymap = L.map('mapdiv')
-            mymap.setView([36.8, -119.4], 6);
-
-            var backgroundLayer = L.tileLayer('http://tile.openstreetmap.org/{z}/{x}/{y}.png')
-            mymap.addLayer(backgroundLayer);
-        </script>
+        <header class="site-header">
+            <div class="logos">
+                <img class="ucs-logo" src="img/ucs_logo.webp" alt="Union of Concerned Scientists">
+                <img src="img/hmc_logo.webp" alt="Harvey Mudd College">
+            </div>
+            <h1>CalTIERRA</h1>
+        </header>
+        <main>
+            <p class="tagline">Tools and Information for Evaluating and Repurposing Rural Agricultural Land</p>
+            <div class="home-actions">
+                <!-- Tutorial / Go to Map buttons go here (teammates) -->
+                 <div class="button-row">
+                    <a href="index.html" class="nav-btn tutorial">← Tutorial</a>
+                    <a href="map.html" class="nav-btn map">Go to Map →</a>
+                </div>
+            </div>
+            <h2>See some example maps below</h2>
+            <!-- Each example opens the map with that layer on (Figma deep links).
+                 Images are Figma mockups: swap for real map screenshots once layers render. -->
+            <section class="examples">
+                <a href="map.html">
+                    <img src="img/example-crop.png" alt="Example map: crop coverage around Fresno">
+                </a>
+                <a href="map.html">
+                    <img src="img/example-water.png" alt="Example map: water use (evapotranspiration) around Fresno">
+                </a>
+                <a href="map.html">
+                    <img src="img/example-both.png" alt="Example map: crop coverage and water use together around Fresno">
+                </a>
+            </section>
+        </main>
     </body>
 </html>
